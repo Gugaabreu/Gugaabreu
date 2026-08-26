@@ -1,16 +1,17 @@
-## Hi there 👋
+# Oi, eu sou o Guga
 
-<!--
-**JohnnyD3pp/JohnnyD3pp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Sistemas de Informação** na ESPM, com foco em **dados e análise**, gosto de programação e de explorar dados. Também gosto de transformar dados em soluções que ajudam na tomada de decisão.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Destaque
+
+No [**course-platform-api**](https://github.com/DPFNeiland/course-platform-api) — API REST em Spring Boot para uma plataforma de cursos, feita em grupo, meu papel foi majoritariamente de **engenharia de software**: modelagem do domínio, levantamento de requisitos e definição da arquitetura.
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+Python · Pandas · R · SQL · Tableau (Prep & Public)
+
+**Fundamentos:** Estruturas de Dados · Algoritmos
