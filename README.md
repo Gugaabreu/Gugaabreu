@@ -7,13 +7,10 @@
     width="100%"
   />
 
-  <p><strong>Information Systems Student | Data Analysis & Data Science</strong></p>
+  <p><strong>Information Systems Undergraduate | Data Analysis & Data Science</strong></p>
 
   <a href="https://www.linkedin.com/in/gustavo-abreu-573599353/">
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Gugaabreu">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </div>
 
@@ -52,49 +49,50 @@ An interdisciplinary team project focused on an online learning platform with su
 - Helped define functional scope, business requirements, and user stories.
 - Participated in the definition of the business solution and contributed to backend implementation using Java and Spring Boot.
 
-## Tech Stack
+<h2 align="center">Tech Stack</h2>
 
 <h3 align="center">Data Analysis & Data Science</h3>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/R-000000?style=for-the-badge&logo=r&logoColor=white" alt="R" />
-  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Tableau-000000?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Jupyter-000000?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
-</div>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,r,mysql&theme=dark" alt="Python, R and MySQL" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://skill-icons-v2.vercel.app/api/icons?i=pandas,jupyter,tableau&theme=dark" alt="Pandas, Jupyter Notebook and Tableau icons" />
+</p>
 
 <h3 align="center">Web Development</h3>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-</div>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS and JavaScript" />
+  </a>
+</p>
 
 <h3 align="center">Additional Technologies</h3>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Java-666666?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-666666?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Node.js-666666?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-</div>
-
-## GitHub Activity & Stats
-
 <p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,spring,nodejs&theme=dark" alt="Java, Spring and Node.js" />
+  </a>
+</p>
+
+<h2 align="center">GitHub Activity & Stats</h2>
+
+<div align="center">
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api?username=Gugaabreu&show_icons=true&hide_border=true&theme=graywhite&rank_icon=github"
+    src="https://github-readme-stats.vercel.app/api?username=Gugaabreu&show_icons=true&hide_border=true&theme=dark&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&rank_icon=github"
     alt="Gustavo's GitHub statistics"
   />
   <img
     height="165"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Gugaabreu&theme=default&hide_border=true&ring=000000&fire=555555&currStreakLabel=000000"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Gugaabreu&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=BBBBBB&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999"
     alt="Gustavo's GitHub contribution streak"
   />
-</p>
+</div>
 
 ---
 
