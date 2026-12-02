@@ -54,37 +54,36 @@ An interdisciplinary team project focused on an online learning platform with su
 
 ## Tech Stack
 
-### Data Analysis & Data Science
+<h3 align="center">Data Analysis & Data Science</h3>
 
-<p>
+<div align="center">
   <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/R-000000?style=for-the-badge&logo=r&logoColor=white" alt="R" />
-  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge" alt="SQL" />
   <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Tableau-000000?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
   <img src="https://img.shields.io/badge/Jupyter-000000?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
-</p>
+</div>
 
-### Web Development
+<h3 align="center">Web Development</h3>
 
-<p>
+<div align="center">
   <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-</p>
+</div>
 
-### Additional Technologies
+<h3 align="center">Additional Technologies</h3>
 
-<p>
+<div align="center">
   <img src="https://img.shields.io/badge/Java-666666?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring%20Boot-666666?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Node.js-666666?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-</p>
+</div>
 
 ## GitHub Activity & Stats
 
-<div align="center">
+<p align="center">
   <img
     height="165"
     src="https://github-readme-stats.vercel.app/api?username=Gugaabreu&show_icons=true&hide_border=true&theme=graywhite&rank_icon=github"
@@ -95,7 +94,7 @@ An interdisciplinary team project focused on an online learning platform with su
     src="https://github-readme-streak-stats.herokuapp.com/?user=Gugaabreu&theme=default&hide_border=true&ring=000000&fire=555555&currStreakLabel=000000"
     alt="Gustavo's GitHub contribution streak"
   />
-</div>
+</p>
 
 ---
 
