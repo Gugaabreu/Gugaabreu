@@ -1,6 +1,6 @@
 # Oi, eu sou o Guga
 
-Estudante de **Sistemas de Informação** na ESPM, com foco em **dados e análise**, gosto de programação e de explorar dados. Também gosto de transformar dados em soluções que ajudam na tomada de decisão.
+Estudante de **Sistemas de Informação** na ESPM, cursando o 4° semestre, com foco em **dados e análise**, gosto de programação e de explorar dados. Também gosto de transformar dados em soluções que ajudam na tomada de decisão.
 
 ---
 
