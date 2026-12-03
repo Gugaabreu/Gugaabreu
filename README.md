@@ -84,13 +84,13 @@ An interdisciplinary team project focused on an online learning platform with su
 <div align="center">
   <img
     height="165"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gugaabreu&theme=github_dark"
-    alt="Gustavo's GitHub statistics"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Gugaabreu&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=BBBBBB&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999"
+    alt="Gustavo's GitHub contribution streak"
   />
   <img
     height="165"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Gugaabreu&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=BBBBBB&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999"
-    alt="Gustavo's GitHub contribution streak"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gugaabreu&theme=github_dark"
+    alt="Gustavo's GitHub statistics"
   />
 </div>
 
