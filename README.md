@@ -67,7 +67,7 @@ An interdisciplinary team project focused on an online learning platform with su
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML, CSS and JavaScript" />
+    <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS and JavaScript" />
   </a>
 </p>
 
@@ -84,12 +84,12 @@ An interdisciplinary team project focused on an online learning platform with su
 <div align="center">
   <img
     height="165"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Gugaabreu&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=BBBBBB&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Gugaabreu&theme=dark&hide_border=false&border=FFFFFF&background=000000&ring=FFFFFF&fire=BBBBBB&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999"
     alt="Gustavo's GitHub contribution streak"
-  />
+  />&emsp;&emsp;
   <img
     height="165"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gugaabreu&theme=github_dark"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gugaabreu&theme=github_dark&bg_color=000000&title_color=FFFFFF&text_color=E6E6E6&border_color=FFFFFF&icon_color=FFFFFF&chart_color=FFFFFF"
     alt="Gustavo's GitHub statistics"
   />
 </div>
