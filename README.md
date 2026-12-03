@@ -84,7 +84,7 @@ An interdisciplinary team project focused on an online learning platform with su
 <div align="center">
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api?username=Gugaabreu&show_icons=true&hide_border=true&theme=dark&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&rank_icon=github"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gugaabreu&theme=github_dark"
     alt="Gustavo's GitHub statistics"
   />
   <img
