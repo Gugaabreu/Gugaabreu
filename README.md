@@ -2,12 +2,12 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:666666&height=180&section=header&text=Gustavo%20Abreu&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=Data%20Analysis%20%7C%20Technology%20%7C%20Software&descAlignY=57&descSize=16"
-    alt="Gustavo Abreu — Data Analysis, Technology and Software"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:666666&height=180&section=header&text=Gustavo%20Abreu&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=Data%20Analytics%20%7C%20Data%20Science%20%7C%20Data%20Engineering&descAlignY=57&descSize=16"
+    alt="Gustavo Abreu — Data Analytics, Data Science and Data Engineering"
     width="100%"
   />
 
-  <p><strong>Information Systems Undergraduate | Data Analysis & Data Science</strong></p>
+  <p><strong>Information Systems Undergraduate at ESPM</strong></p>
 
   <a href="https://www.linkedin.com/in/gustavo-abreu-573599353/">
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -18,9 +18,9 @@
 
 ## About Me
 
-I'm an **Information Systems student at ESPM** interested in **Data Analysis, Data Science, and software development**. I enjoy exploring data, identifying patterns, and turning information into insights that can support better decisions.
+I'm an **Information Systems student at ESPM** interested in **Data Analytics, Data Science, and Data Engineering**. I enjoy working with data throughout its lifecycle — from data preparation and pipelines to exploratory analysis and machine learning — turning information into insights that can support better decisions.
 
-I'm also interested in understanding how technology and business connect — from analyzing a problem and defining requirements to contributing to the development of a solution.
+I'm also interested in how data-driven solutions connect with business needs, combining analytical thinking with requirements definition, product decisions, and software development.
 
 ## Featured Projects
 
