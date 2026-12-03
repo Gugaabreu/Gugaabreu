@@ -67,7 +67,7 @@ An interdisciplinary team project focused on an online learning platform with su
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS and JavaScript" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML, CSS and JavaScript" />
   </a>
 </p>
 
