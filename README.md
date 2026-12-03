@@ -75,7 +75,7 @@ An interdisciplinary team project focused on an online learning platform with su
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,nodejs&theme=dark" alt="Java, Spring and Node.js" />
+    <img src="https://skillicons.dev/icons?i=java,spring,nodejs,cpp&theme=dark" alt="Java, Spring, Node.js and C++" />
   </a>
 </p>
 
