@@ -9,7 +9,7 @@
 
   <p><strong>Information Systems Undergraduate at ESPM</strong></p>
 
-  <a href="https://www.linkedin.com/in/gustavo-abreu-573599353/">
+  <a href="https://www.linkedin.com/in/abreu-gustavo/">
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
