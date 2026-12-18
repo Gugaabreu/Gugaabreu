@@ -9,17 +9,11 @@
 
   <p><strong>Information Systems Undergraduate at ESPM</strong></p>
 
-  <a href="https://www.linkedin.com/in/gustavo-abreu-573599353/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="./Gustavo_Abreu_Resume_EN.pdf">
-    <img src="https://img.shields.io/badge/Resume%20(EN)-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume (EN)" />
-  </a>
-  &nbsp;
-  <a href="./Gustavo_Abreu_Curriculo_PT-BR.pdf">
-    <img src="https://img.shields.io/badge/Resume%20(PT--BR)-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume (PT-BR)" />
-  </a>
+  <p align="center">
+    <a href="https://www.linkedin.com/in/gustavo-abreu-573599353/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;
+    <a href="./Gustavo_Abreu_Resume_EN.pdf"><img src="https://img.shields.io/badge/Resume%20(EN)-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume (EN)" /></a>&nbsp;&nbsp;
+    <a href="./Gustavo_Abreu_Curriculo_PT-BR.pdf"><img src="https://img.shields.io/badge/Resume%20(PT--BR)-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume (PT-BR)" /></a>
+  </p>
 </div>
 
 ---
